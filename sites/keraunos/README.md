@@ -20,6 +20,10 @@ UnityでWindows試遊版をビルドし、既存の `Tools/Build/Package-Prototy
 
 添付名は毎回 `Keraunos-Windows.zip` になります。サイトのボタンはGitHubの最新Releaseへ接続します。公開済みタグは再利用せず、新しいタグで履歴を残します。`-WhatIf` でZIPの識別情報を確認してから公開処理を止められます。
 
+同じビルドのZIPを保持したまま公開用パッケージを作る場合は、`Package-Prototype.ps1 -OutputLabel pages`を指定します。公開用のZIPから展開したフォルダでも`Smoke-Player.ps1`を実行してから公開します。
+
+2026-12-05版はPractice／Battle、大きな斬撃を飛ばす必殺技、DualSenseの操作表示、遠距離敵の被弾表示を含みます。公開メモは`docs/playtest/releases/playtest-20261205-special-slash.md`です。
+
 ## サイトの更新
 
 このリポジトリ内でサイトの変更をコミットし、公開用ブランチへ反映します。

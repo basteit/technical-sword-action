@@ -1,4 +1,7 @@
-param([Parameter(Mandatory = $true)][string]$BuildReport)
+param(
+    [Parameter(Mandatory = $true)][string]$BuildReport,
+    [ValidatePattern('^[A-Za-z0-9_-]*$')][string]$OutputLabel = ''
+)
 $ErrorActionPreference = 'Stop'
 $root = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '../..'))
 $builds = [IO.Path]::GetFullPath((Join-Path $root 'Builds/Playtest')) + [IO.Path]::DirectorySeparatorChar
@@ -9,8 +12,9 @@ if (-not $report.completed -or -not $report.success) { throw 'A successful, comp
 $source = [IO.Path]::GetFullPath($report.outputDirectory)
 if (-not $source.StartsWith($builds, [StringComparison]::OrdinalIgnoreCase)) { throw 'Build output is outside Builds/Playtest.' }
 $directory = [IO.Path]::GetDirectoryName($reportPath)
-$package = Join-Path $directory 'Package/TechnicalSwordAction-Prototype'
-$zip = Join-Path $directory ($report.buildId + '.zip')
+$suffix = if ($OutputLabel) { '-' + $OutputLabel } else { '' }
+$package = Join-Path $directory ('Package' + $suffix + '/TechnicalSwordAction-Prototype')
+$zip = Join-Path $directory ($report.buildId + $suffix + '.zip')
 if ((Test-Path -LiteralPath $package) -or (Test-Path -LiteralPath $zip)) { throw 'Refusing to overwrite an existing package.' }
 New-Item -ItemType Directory -Path $package -Force | Out-Null
 Get-ChildItem -LiteralPath $source -Force | Where-Object {
