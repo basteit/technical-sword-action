@@ -24,6 +24,8 @@ UnityでWindows試遊版をビルドし、既存の `Tools/Build/Package-Prototy
 
 2026-12-05版はPractice／Battle、大きな斬撃を飛ばす必殺技、DualSenseの操作表示、遠距離敵の被弾表示を含みます。公開メモは`docs/playtest/releases/playtest-20261205-special-slash.md`です。
 
+同日のBGM・向き修正版は、森をタイトル、ロックを戦闘のBGMへ割り当て、必殺技後の人物の反転を修正しています。公開メモは`docs/playtest/releases/playtest-20261205-music-facing-fix.md`です。
+
 ## サイトの更新
 
 このリポジトリ内でサイトの変更をコミットし、公開用ブランチへ反映します。
