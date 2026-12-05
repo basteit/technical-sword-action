@@ -28,6 +28,8 @@ UnityでWindows試遊版をビルドし、既存の `Tools/Build/Package-Prototy
 
 同日の追加更新では、モード選択のEscでタイトルへ戻り、必殺技の発動開始からモーション終了まで無敵になります。公開メモは`docs/playtest/releases/playtest-20261205-menu-special-invincible.md`です。
 
+同日の試遊フィードバック修正版は、被弾時の音響、遠距離敵の射撃不発と予兆、ボスの予兆時間、練習の切替・終了とUI説明、カーソル表示、Windows初期フルスクリーンを調整しています。公開メモは`docs/playtest/releases/playtest-20261205-feedback-polish.md`、提案・保留の対応表は`docs/planning/playtest-feedback-20261205.md`です。
+
 ## サイトの更新
 
 このリポジトリ内でサイトの変更をコミットし、公開用ブランチへ反映します。
