@@ -26,6 +26,8 @@ UnityでWindows試遊版をビルドし、既存の `Tools/Build/Package-Prototy
 
 同日のBGM・向き修正版は、森をタイトル、ロックを戦闘のBGMへ割り当て、必殺技後の人物の反転を修正しています。公開メモは`docs/playtest/releases/playtest-20261205-music-facing-fix.md`です。
 
+同日の追加更新では、モード選択のEscでタイトルへ戻り、必殺技の発動開始からモーション終了まで無敵になります。公開メモは`docs/playtest/releases/playtest-20261205-menu-special-invincible.md`です。
+
 ## サイトの更新
 
 このリポジトリ内でサイトの変更をコミットし、公開用ブランチへ反映します。
